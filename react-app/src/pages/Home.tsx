@@ -89,6 +89,11 @@ const componentGroups = [
         href: "/pagination",
       },
       {
+        name: "Data Table",
+        description: "Carbon-style data table with pluggable search, filters, action buttons, batch selection, collapsible and parent-child rows.",
+        href: "/data-table",
+      },
+      {
         name: "Menu",
         description: "Carbon-style menu with nested submenus, checkable items and Popper positioning.",
         href: "/menu",

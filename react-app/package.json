@@ -12,6 +12,7 @@
   "dependencies": {
     "@popperjs/core": "^2.11.8",
     "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-table": "^9.3.1",
     "date-fns": "^4.4.0",
     "fuse.js": "^7.5.0",
     "react": "^19.3.1",

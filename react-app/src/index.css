@@ -24,6 +24,7 @@
   --color-subtle: #c6c6c6;
   --color-disabled: #c6c6c6;
   --color-light: #f4f4f4;
+  --color-accent: #393939;
 
   /* Static light gray (does not change with theme) */
   --color-paper: #f4f4f4;
@@ -40,4 +41,5 @@
   --color-subtle: #393939;
   --color-disabled: #e0e0e0;
   --color-light: #161616;
+  --color-accent: #e0e0e0;
 }

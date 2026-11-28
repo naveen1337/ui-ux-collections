@@ -804,6 +804,57 @@
         "icons/react/caret-right-icon",
         "icons/react/chevron-down-icon"
       ]
+    },
+    {
+      "name": "data-table",
+      "framework": "react",
+      "path": "components/data-table/react/data-table.tsx",
+      "variants": [
+        "default",
+        "selectable",
+        "batch-actions",
+        "expandable",
+        "parent-child",
+        "search",
+        "filters",
+        "sortable",
+        "zebra",
+        "sticky-header",
+        "loading",
+        "server-mode",
+        "pagination",
+        "xs",
+        "sm",
+        "md",
+        "lg"
+      ],
+      "tokens": [
+        "color.primary",
+        "color.primary-hover",
+        "color.bg",
+        "color.surface",
+        "color.surface-hover",
+        "color.accent",
+        "color.secondary-hover",
+        "color.border",
+        "color.muted",
+        "color.subtle",
+        "color.light",
+        "color.success",
+        "color.warning",
+        "color.error",
+        "color.info"
+      ],
+      "dependencies": [
+        "@tanstack/react-table",
+        "button",
+        "checkbox",
+        "multi-select",
+        "pagination",
+        "icons/react/search-icon",
+        "icons/react/chevron-down-icon",
+        "icons/react/close-icon"
+      ]
     }
   ],
   "tokens": {

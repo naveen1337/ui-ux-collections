@@ -200,7 +200,7 @@ Data Display
 
 - **Table / Data Table** (sorting, pagination, row select)
 
-  - [ ] React (IBM)
+  - [x] React (IBM) — `components/data-table/react/`
   - [ ] Jinja2 Template (server-rendered pagination)
   - [ ] React Native
 

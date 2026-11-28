@@ -150,7 +150,7 @@ export function MultiSelect({
   const sm = size === "sm";
 
   return (
-    <div ref={rootRef} className={`relative text-light ${className ?? ""}`}>
+    <div ref={rootRef} className={`relative text-light w-full ${className ?? ""}`}>
       {label != null && (
         <span
           id={`${listBoxId}-label`}

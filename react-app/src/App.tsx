@@ -24,6 +24,7 @@ import { BreadcrumbPage } from "./pages/Breadcrumb";
 import { InlineLoadingPage } from "./pages/InlineLoading";
 import { NotificationPage } from "./pages/Notification";
 import { PaginationPage } from "./pages/Pagination";
+import { DataTablePage } from "./pages/DataTable";
 
 function App() {
   return (
@@ -53,6 +54,7 @@ function App() {
           <Route path="/inline-loading" element={<InlineLoadingPage />} />
           <Route path="/notification" element={<NotificationPage />} />
           <Route path="/pagination" element={<PaginationPage />} />
+          <Route path="/data-table" element={<DataTablePage />} />
           <Route path="/cards" element={<Cards />} />
         </Route>
       </Routes>

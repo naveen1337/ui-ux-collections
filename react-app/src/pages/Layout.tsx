@@ -43,7 +43,7 @@ const componentGroups = [
   {
     id: "navigation",
     label: "Navigation",
-    items: ["Navbar", "Node Sidebar", "Breadcrumb", "Pagination", "Menu"],
+    items: ["Navbar", "Node Sidebar", "Breadcrumb", "Pagination", "Menu", "Data Table"],
   },
   {
     id: "display",
@@ -103,6 +103,7 @@ const sidebarCategories: NodeCategory[] = [
       },
       { id: "breadcrumb", label: "Breadcrumb", icon: <ChevronDownIcon className="h-4 w-4" />, recent: true },
       { id: "pagination", label: "Pagination", icon: <CaretRightIcon className="h-4 w-4" />, recent: true },
+      { id: "data-table", label: "Data Table", icon: <FileSearchIcon className="h-4 w-4" />, recent: true },
       { id: "menu", label: "Menu", icon: <KebabIcon className="h-4 w-4" />, recent: true },
     ],
   },
@@ -160,6 +161,7 @@ const menuRoutes: Record<string, string> = {
   "Inline Loading": "/inline-loading",
   Notification: "/notification",
   Pagination: "/pagination",
+  "Data Table": "/data-table",
   "Node Sidebar": "/node-sidebar",
   "Resource Card": "/cards",
   "Form Progress": "/form-progress",
@@ -187,6 +189,7 @@ const nodeRoutes: Record<string, string> = {
   "inline-loading": "/inline-loading",
   notification: "/notification",
   pagination: "/pagination",
+  "data-table": "/data-table",
   "metric-card": "/metrics",
   "resource-card": "/cards",
 };
