@@ -26,6 +26,7 @@ import { NotificationPage } from "./pages/Notification";
 import { PaginationPage } from "./pages/Pagination";
 import { DataTablePage } from "./pages/DataTable";
 import { AiChatBoxPage } from "./pages/AiChatBox";
+import { LoginPagePage } from "./pages/LoginPage";
 
 function App() {
   return (
@@ -59,6 +60,7 @@ function App() {
           <Route path="/data-table" element={<DataTablePage />} />
           <Route path="/cards" element={<Cards />} />
         </Route>
+        <Route path="/login-page" element={<LoginPagePage />} />
       </Routes>
     </BrowserRouter>
   );

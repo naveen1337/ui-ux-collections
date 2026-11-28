@@ -56,6 +56,11 @@ const componentGroups = [
     label: "Feedback",
     items: ["Form Progress", "Inline Loading", "Notification"],
   },
+  {
+    id: "pre-made-pages",
+    label: "Pre Made Pages",
+    items: ["Login Page"],
+  },
 ];
 
 const menus = componentGroups.map(({ label, items }) => ({ label, items }));
@@ -140,6 +145,13 @@ const sidebarCategories: NodeCategory[] = [
       { id: "notification", label: "Notification", icon: <WarningIcon className="h-4 w-4" />, recent: true },
     ],
   },
+  {
+    id: "pre-made-pages",
+    label: "Pre Made Pages",
+    items: [
+      { id: "login-page", label: "Login Page", icon: <LayoutIcon className="h-4 w-4" />, recent: true },
+    ],
+  },
 ];
 
 const menuRoutes: Record<string, string> = {
@@ -168,6 +180,7 @@ const menuRoutes: Record<string, string> = {
   "Node Sidebar": "/node-sidebar",
   "Resource Card": "/cards",
   "Form Progress": "/form-progress",
+  "Login Page": "/login-page",
 };
 
 const nodeRoutes: Record<string, string> = {
@@ -196,6 +209,7 @@ const nodeRoutes: Record<string, string> = {
   "data-table": "/data-table",
   "metric-card": "/metrics",
   "resource-card": "/cards",
+  "login-page": "/login-page",
 };
 
 function Content({ children }: { children: ReactNode }) {

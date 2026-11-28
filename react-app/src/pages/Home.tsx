@@ -155,6 +155,16 @@ const componentGroups = [
       },
     ],
   },
+  {
+    label: "Pre Made Pages",
+    components: [
+      {
+        name: "Login Page",
+        description: "Sign-in page with brand panel, email and password form, and Azure or GitHub alternative logins.",
+        href: "/login-page",
+      },
+    ],
+  },
 ];
 
 const searchableComponents = componentGroups.flatMap((group) =>
