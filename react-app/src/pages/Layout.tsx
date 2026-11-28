@@ -59,7 +59,7 @@ const componentGroups = [
   {
     id: "pre-made-pages",
     label: "Pre Made Pages",
-    items: ["Login Page"],
+    items: ["Login Page", "Dashboard"],
   },
 ];
 
@@ -156,6 +156,7 @@ const sidebarCategories: NodeCategory[] = [
     label: "Pre Made Pages",
     items: [
       { id: "login-page", label: "Login Page", icon: <LayoutIcon className="h-4 w-4" />, recent: true },
+      { id: "dashboard", label: "Dashboard", icon: <LayoutIcon className="h-4 w-4" />, recent: true },
     ],
   },
 ];
@@ -188,6 +189,7 @@ const menuRoutes: Record<string, string> = {
   "Info Card": "/info-card",
   "Form Progress": "/form-progress",
   "Login Page": "/login-page",
+  Dashboard: "/dashboard",
 };
 
 const nodeRoutes: Record<string, string> = {
@@ -218,6 +220,7 @@ const nodeRoutes: Record<string, string> = {
   "resource-card": "/cards",
   "info-card": "/info-card",
   "login-page": "/login-page",
+  dashboard: "/dashboard",
 };
 
 function Content({ children }: { children: ReactNode }) {

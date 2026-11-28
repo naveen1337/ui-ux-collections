@@ -1009,6 +1009,31 @@
       ]
     },
     {
+      "name": "dashboard",
+      "framework": "react",
+      "path": "components/pre-made-pages/react/dashboard.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [
+        "color.primary",
+        "color.success",
+        "color.error",
+        "color.bg",
+        "color.surface",
+        "color.surface-hover",
+        "color.border",
+        "color.muted",
+        "color.subtle",
+        "color.light"
+      ],
+      "dependencies": [
+        "navbar",
+        "metric-card",
+        "button"
+      ]
+    },
+    {
       "name": "azure-icon",
       "framework": "react",
       "path": "components/icons/react/azure-icon.tsx",

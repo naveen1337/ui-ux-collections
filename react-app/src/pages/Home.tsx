@@ -168,6 +168,11 @@ const componentGroups = [
         description: "Sign-in page with brand panel, email and password form, and Azure or GitHub alternative logins.",
         href: "/login-page",
       },
+      {
+        name: "Dashboard",
+        description: "Crypto trading dashboard with coin metric cards, balance actions and chart and table slots.",
+        href: "/dashboard",
+      },
     ],
   },
 ];
