@@ -25,6 +25,7 @@ import { InlineLoadingPage } from "./pages/InlineLoading";
 import { NotificationPage } from "./pages/Notification";
 import { PaginationPage } from "./pages/Pagination";
 import { DataTablePage } from "./pages/DataTable";
+import { AiChatBoxPage } from "./pages/AiChatBox";
 
 function App() {
   return (
@@ -42,6 +43,7 @@ function App() {
           <Route path="/form-progress" element={<FormProgressPage />} />
           <Route path="/inputs" element={<InputsPage />} />
           <Route path="/text-areas" element={<TextAreasPage />} />
+          <Route path="/ai-chat-box" element={<AiChatBoxPage />} />
           <Route path="/checkbox" element={<CheckboxPage />} />
           <Route path="/radio-group" element={<RadioGroupPage />} />
           <Route path="/toggle" element={<TogglePage />} />

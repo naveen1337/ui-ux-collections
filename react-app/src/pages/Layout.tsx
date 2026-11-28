@@ -31,6 +31,7 @@ const componentGroups = [
     items: [
       "Input",
       "Text Area",
+      "AI Chat Box",
       "Checkbox",
       "Radio Group",
       "Toggle",
@@ -73,6 +74,7 @@ const sidebarCategories: NodeCategory[] = [
     items: [
       { id: "input", label: "Input", icon: <PenIcon className="h-4 w-4" /> },
       { id: "text-area", label: "Text Area", icon: <PenIcon className="h-4 w-4" /> },
+      { id: "ai-chat-box", label: "AI Chat Box", icon: <TriggerIcon className="h-4 w-4" />, recent: true },
       { id: "checkbox", label: "Checkbox", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "radio-group", label: "Radio Group", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "toggle", label: "Toggle", icon: <TriggerIcon className="h-4 w-4" /> },
@@ -152,6 +154,7 @@ const menuRoutes: Record<string, string> = {
   Button: "/buttons",
   Input: "/inputs",
   "Text Area": "/text-areas",
+  "AI Chat Box": "/ai-chat-box",
   Checkbox: "/checkbox",
   "Radio Group": "/radio-group",
   Toggle: "/toggle",
@@ -173,6 +176,7 @@ const nodeRoutes: Record<string, string> = {
   "node-sidebar": "/node-sidebar",
   input: "/inputs",
   "text-area": "/text-areas",
+  "ai-chat-box": "/ai-chat-box",
   checkbox: "/checkbox",
   "radio-group": "/radio-group",
   toggle: "/toggle",

@@ -29,6 +29,11 @@ const componentGroups = [
         href: "/text-areas",
       },
       {
+        name: "AI Chat Box",
+        description: "Prompt input for AI assistants with attach, voice and AI action controls.",
+        href: "/ai-chat-box",
+      },
+      {
         name: "Checkbox",
         description: "Carbon-style checkboxes with checked, indeterminate, disabled, and invalid states.",
         href: "/checkbox",

@@ -336,6 +336,96 @@
       ]
     },
     {
+      "name": "ai-chat-box",
+      "framework": "react",
+      "path": "components/inputs/react/ai-chat-box.tsx",
+      "variants": [
+        "default",
+        "multi-line",
+        "file-attachments",
+        "voice-dictation",
+        "disabled"
+      ],
+      "tokens": [
+        "color.primary",
+        "color.primary-hover",
+        "color.error",
+        "color.surface",
+        "color.surface-hover",
+        "color.border",
+        "color.muted",
+        "color.light"
+      ],
+      "dependencies": [
+        "icons/react/paperclip-icon",
+        "icons/react/microphone-icon",
+        "icons/react/arrow-right-icon",
+        "icons/react/document-icon",
+        "icons/react/close-icon",
+        "icons/react/stop-icon"
+      ]
+    },
+    {
+      "name": "stop-icon",
+      "framework": "react",
+      "path": "components/icons/react/stop-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
+      "name": "paperclip-icon",
+      "framework": "react",
+      "path": "components/icons/react/paperclip-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
+      "name": "document-icon",
+      "framework": "react",
+      "path": "components/icons/react/document-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
+      "name": "microphone-icon",
+      "framework": "react",
+      "path": "components/icons/react/microphone-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
+      "name": "sparkle-icon",
+      "framework": "react",
+      "path": "components/icons/react/sparkle-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
+      "name": "arrow-right-icon",
+      "framework": "react",
+      "path": "components/icons/react/arrow-right-icon.tsx",
+      "variants": [
+        "default"
+      ],
+      "tokens": [],
+      "dependencies": []
+    },
+    {
       "name": "resource-card",
       "framework": "react",
       "path": "components/cards/react/resource-card.tsx",
