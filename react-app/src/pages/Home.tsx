@@ -124,6 +124,11 @@ const componentGroups = [
         href: "/cards",
       },
       {
+        name: "Info Card",
+        description: "Info cards for people and products with avatar, score, tags, contact details and footer activity.",
+        href: "/info-card",
+      },
+      {
         name: "Tag",
         description: "Carbon-style tags: read-only, dismissible, selectable and operational, in three sizes.",
         href: "/tag",

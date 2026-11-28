@@ -16,6 +16,7 @@ import { RadioGroupPage } from "./pages/RadioGroup";
 import { TogglePage } from "./pages/Toggle";
 import { NodeSidebarPage } from "./pages/NodeSidebar";
 import { Cards } from "./pages/Cards";
+import { InfoCardPage } from "./pages/InfoCard";
 import { AccordionPage } from "./pages/Accordion";
 import { MenuPage } from "./pages/Menu";
 import { TagPage } from "./pages/Tag";
@@ -59,6 +60,7 @@ function App() {
           <Route path="/pagination" element={<PaginationPage />} />
           <Route path="/data-table" element={<DataTablePage />} />
           <Route path="/cards" element={<Cards />} />
+          <Route path="/info-card" element={<InfoCardPage />} />
         </Route>
         <Route path="/login-page" element={<LoginPagePage />} />
       </Routes>

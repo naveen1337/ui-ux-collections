@@ -137,6 +137,14 @@ export function MailIcon({ className }: NodeIconProps) {
   );
 }
 
+export function PhoneIcon({ className }: NodeIconProps) {
+  return (
+    <Svg className={className}>
+      <path d="M9 4h5l2 7-3 2a14 14 0 0 0 6 6l2-3 7 2v5a2 2 0 0 1-2 2A22 22 0 0 1 7 6a2 2 0 0 1 2-2z" />
+    </Svg>
+  );
+}
+
 export function LayoutIcon({ className }: NodeIconProps) {
   return (
     <Svg className={className}>

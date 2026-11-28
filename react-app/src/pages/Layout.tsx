@@ -49,7 +49,7 @@ const componentGroups = [
   {
     id: "display",
     label: "Display",
-    items: ["Accordion", "Metric Card", "Resource Card", "Tag", "Tree View"],
+    items: ["Accordion", "Metric Card", "Resource Card", "Info Card", "Tag", "Tree View"],
   },
   {
     id: "feedback",
@@ -132,6 +132,12 @@ const sidebarCategories: NodeCategory[] = [
         icon: <FileSearchIcon className="h-4 w-4" />,
         recent: true,
       },
+      {
+        id: "info-card",
+        label: "Info Card",
+        icon: <FileSearchIcon className="h-4 w-4" />,
+        recent: true,
+      },
       { id: "tag", label: "Tag", icon: <FilterIcon className="h-4 w-4" />, recent: true },
       { id: "tree-view", label: "Tree View", icon: <FileSearchIcon className="h-4 w-4" />, recent: true },
     ],
@@ -179,6 +185,7 @@ const menuRoutes: Record<string, string> = {
   "Data Table": "/data-table",
   "Node Sidebar": "/node-sidebar",
   "Resource Card": "/cards",
+  "Info Card": "/info-card",
   "Form Progress": "/form-progress",
   "Login Page": "/login-page",
 };
@@ -209,6 +216,7 @@ const nodeRoutes: Record<string, string> = {
   "data-table": "/data-table",
   "metric-card": "/metrics",
   "resource-card": "/cards",
+  "info-card": "/info-card",
   "login-page": "/login-page",
 };
 
