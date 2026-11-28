@@ -26,7 +26,7 @@ const categories: NodeCategory[] = [
     id: "triggers",
     label: "Triggers",
     items: [
-      { id: "manual-trigger", label: "Manual trigger", icon: <TriggerIcon className="h-4 w-4" />, tags: ["popular"], recent: true },
+      { id: "manual-trigger", label: "Manual trigger", icon: <TriggerIcon className="h-4 w-4" />, recent: true },
       { id: "content-created", label: "Content created", icon: <FilePlusIcon className="h-4 w-4" /> },
       { id: "schedule", label: "Schedule", icon: <CalendarIcon className="h-4 w-4" />, recent: true },
       { id: "webhook", label: "Webhook", icon: <WebhookIcon className="h-4 w-4" /> },
@@ -37,7 +37,7 @@ const categories: NodeCategory[] = [
     label: "Research",
     items: [
       { id: "research", label: "Research", icon: <FileSearchIcon className="h-4 w-4" />, recent: true },
-      { id: "deep-research", label: "Deep research", icon: <FilterIcon className="h-4 w-4" />, tags: ["new"], favourite: true },
+      { id: "deep-research", label: "Deep research", icon: <FilterIcon className="h-4 w-4" />, favourite: true },
       { id: "competitor-analysis", label: "Competitor analysis", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "keyword-analysis", label: "Keyword analysis", icon: <KeyIcon className="h-4 w-4" />, recent: true },
       { id: "website-crawl", label: "Website crawl", icon: <GlobeIcon className="h-4 w-4" />, tags: ["beta"] },

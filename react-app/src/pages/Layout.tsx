@@ -19,62 +19,63 @@ import { PanelIcon } from "../../../components/icons/react/panel-icon";
 import { KebabIcon } from "../../../components/icons/react/kebab-icon";
 import { WarningIcon } from "../../../components/icons/react/warning-icon";
 
-const menus = [
-    {
-      label: "Components",
-      items: [
-        "Accordion",
-        "Menu",
-        "Metric Card",
-        "Navbar",
-        "Multi Select",
-        "Single Select",
-        "Date Range Picker",
-        "Single Date Picker",
-        "Button",
-        "Input",
-        "Text Area",
-        "Checkbox",
-        "Radio Group",
-        "Toggle",
-        "Tag",
-        "Tree View",
-        "Breadcrumb",
-        "Inline Loading",
-        "Notification",
-        "Pagination",
-        "Node Sidebar",
-        "Resource Card",
-      ],
-    },
-];
-
-const sidebarCategories: NodeCategory[] = [
+const componentGroups = [
   {
-    id: "general",
-    label: "General",
+    id: "actions",
+    label: "Actions",
+    items: ["Button"],
+  },
+  {
+    id: "inputs",
+    label: "Inputs",
     items: [
-      { id: "navbar", label: "Navbar", icon: <LayoutIcon className="h-4 w-4" />, recent: true },
-      { id: "button", label: "Button", icon: <TriggerIcon className="h-4 w-4" />, tags: ["popular"] },
-      {
-        id: "node-sidebar",
-        label: "Node Sidebar",
-        icon: <PanelIcon className="h-4 w-4" />,
-        tags: ["new"],
-        recent: true,
-      },
+      "Input",
+      "Text Area",
+      "Checkbox",
+      "Radio Group",
+      "Toggle",
+      "Single Select",
+      "Multi Select",
+      "Date Range Picker",
+      "Single Date Picker",
     ],
   },
   {
-    id: "forms",
-    label: "Forms",
+    id: "navigation",
+    label: "Navigation",
+    items: ["Navbar", "Node Sidebar", "Breadcrumb", "Pagination", "Menu"],
+  },
+  {
+    id: "display",
+    label: "Display",
+    items: ["Accordion", "Metric Card", "Resource Card", "Tag", "Tree View"],
+  },
+  {
+    id: "feedback",
+    label: "Feedback",
+    items: ["Form Progress", "Inline Loading", "Notification"],
+  },
+];
+
+const menus = componentGroups.map(({ label, items }) => ({ label, items }));
+
+const sidebarCategories: NodeCategory[] = [
+  {
+    id: "actions",
+    label: "Actions",
+    items: [
+      { id: "button", label: "Button", icon: <TriggerIcon className="h-4 w-4" /> },
+    ],
+  },
+  {
+    id: "inputs",
+    label: "Inputs",
     items: [
       { id: "input", label: "Input", icon: <PenIcon className="h-4 w-4" /> },
       { id: "text-area", label: "Text Area", icon: <PenIcon className="h-4 w-4" /> },
       { id: "checkbox", label: "Checkbox", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "radio-group", label: "Radio Group", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "toggle", label: "Toggle", icon: <TriggerIcon className="h-4 w-4" /> },
-      { id: "tag", label: "Tag", icon: <FilterIcon className="h-4 w-4" />, tags: ["new"], recent: true },
       { id: "single-select", label: "Single Select", icon: <TargetIcon className="h-4 w-4" /> },
       { id: "multi-select", label: "Multi Select", icon: <FilterIcon className="h-4 w-4" /> },
       {
@@ -87,25 +88,33 @@ const sidebarCategories: NodeCategory[] = [
         label: "Single Date Picker",
         icon: <CalendarIcon className="h-4 w-4" />,
       },
-      { id: "accordion", label: "Accordion", icon: <ChevronDownIcon className="h-4 w-4" />, recent: true },
-      { id: "menu", label: "Menu", icon: <KebabIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "tree-view", label: "Tree View", icon: <FileSearchIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "breadcrumb", label: "Breadcrumb", icon: <ChevronDownIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "inline-loading", label: "Inline Loading", icon: <FilePlusIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "notification", label: "Notification", icon: <WarningIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "pagination", label: "Pagination", icon: <CaretRightIcon className="h-4 w-4" />, tags: ["new"], recent: true },
-      { id: "form-progress", label: "Form Progress", icon: <FilePlusIcon className="h-4 w-4" /> },
     ],
   },
   {
-    id: "cards",
-    label: "Cards",
+    id: "navigation",
+    label: "Navigation",
     items: [
+      { id: "navbar", label: "Navbar", icon: <LayoutIcon className="h-4 w-4" />, recent: true },
+      {
+        id: "node-sidebar",
+        label: "Node Sidebar",
+        icon: <PanelIcon className="h-4 w-4" />,
+        recent: true,
+      },
+      { id: "breadcrumb", label: "Breadcrumb", icon: <ChevronDownIcon className="h-4 w-4" />, recent: true },
+      { id: "pagination", label: "Pagination", icon: <CaretRightIcon className="h-4 w-4" />, recent: true },
+      { id: "menu", label: "Menu", icon: <KebabIcon className="h-4 w-4" />, recent: true },
+    ],
+  },
+  {
+    id: "display",
+    label: "Display",
+    items: [
+      { id: "accordion", label: "Accordion", icon: <ChevronDownIcon className="h-4 w-4" />, recent: true },
       {
         id: "metric-card",
         label: "Metric Card",
         icon: <FileSearchIcon className="h-4 w-4" />,
-        tags: ["popular"],
         favourite: true,
         recent: true,
       },
@@ -113,9 +122,19 @@ const sidebarCategories: NodeCategory[] = [
         id: "resource-card",
         label: "Resource Card",
         icon: <FileSearchIcon className="h-4 w-4" />,
-        tags: ["new"],
         recent: true,
       },
+      { id: "tag", label: "Tag", icon: <FilterIcon className="h-4 w-4" />, recent: true },
+      { id: "tree-view", label: "Tree View", icon: <FileSearchIcon className="h-4 w-4" />, recent: true },
+    ],
+  },
+  {
+    id: "feedback",
+    label: "Feedback",
+    items: [
+      { id: "form-progress", label: "Form Progress", icon: <FilePlusIcon className="h-4 w-4" /> },
+      { id: "inline-loading", label: "Inline Loading", icon: <FilePlusIcon className="h-4 w-4" />, recent: true },
+      { id: "notification", label: "Notification", icon: <WarningIcon className="h-4 w-4" />, recent: true },
     ],
   },
 ];
@@ -132,17 +151,18 @@ const menuRoutes: Record<string, string> = {
   Button: "/buttons",
   Input: "/inputs",
   "Text Area": "/text-areas",
-  "Checkbox": "/checkbox",
+  Checkbox: "/checkbox",
   "Radio Group": "/radio-group",
-  "Toggle": "/toggle",
-  "Tag": "/tag",
+  Toggle: "/toggle",
+  Tag: "/tag",
   "Tree View": "/tree-view",
-  "Breadcrumb": "/breadcrumb",
+  Breadcrumb: "/breadcrumb",
   "Inline Loading": "/inline-loading",
   Notification: "/notification",
   Pagination: "/pagination",
   "Node Sidebar": "/node-sidebar",
   "Resource Card": "/cards",
+  "Form Progress": "/form-progress",
 };
 
 const nodeRoutes: Record<string, string> = {
