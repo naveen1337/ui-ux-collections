@@ -52,7 +52,6 @@ import { SearchIcon } from "../../icons/react/search-icon";
 import { ChevronDownIcon } from "../../icons/react/chevron-down-icon";
 import { CloseIcon } from "../../icons/react/close-icon";
 import { Pagination } from "../../paginations/react/pagination";
-import { FilterIcon } from "../../icons/react/node-icons";
 
 export type DataTableSortDirection = "asc" | "desc";
 export type DataTableSortState = { key: string; direction: DataTableSortDirection } | null;
